@@ -1,5 +1,7 @@
 # Reactive Programming with Spring WebFlux
 
+![Simplified request and response flow](webflux-flow.svg)
+
 A coursework project exploring reactive programming with Spring WebFlux. The implementation is under `Projeto2-IS/`; the report is available as [Relatorio_Projeto2_IS.pdf](Relatorio_Projeto2_IS.pdf).
 
 ## Repository contents
